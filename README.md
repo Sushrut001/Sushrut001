@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0A84FF,50:5E5CE6,100:BF5AF2&text=Sushrut%20Gaikwad&fontSize=58&fontColor=F5F5F7&fontAlign=50&fontAlignY=38&animation=twinkling&desc=Data%20Analyst%20%C2%B7%20Pune%2C%20India&descSize=20&descAlignY=60&descColor=E5E5EA" width="100%" alt="Sushrut Gaikwad, Data Analyst" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0A84FF,35:5E5CE6,70:BF5AF2,100:FF375F&text=Sushrut%20Gaikwad&fontSize=60&fontColor=F5F5F7&fontAlign=50&fontAlignY=36&animation=twinkling&desc=Data%20Analyst%20%C2%B7%20Dashboards%20%C2%B7%20Insights%20%C2%B7%20Storytelling&descSize=20&descAlignY=58&descColor=E5E5EA" width="100%" alt="Sushrut Gaikwad, Data Analyst" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1000&color=64D2FF&center=true&vCenter=true&width=780&height=50&lines=Turning+raw+data+into+decisions;SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+Tableau+%C2%B7+Excel;Dashboards+that+drive+real+decisions;Insight+first.+Charts+second." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=23&duration=3200&pause=1000&color=64D2FF&center=true&vCenter=true&width=800&height=54&lines=Turning+raw+data+into+decisions;SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+Tableau+%C2%B7+Excel;Dashboards+that+drive+real+decisions;Insight+first.+Charts+second." alt="Typing animation" />
 </a>
 
 <br/>
@@ -14,12 +14,13 @@
 
 ![Status](https://img.shields.io/badge/●_Open_to_work-30D158?style=flat-square&labelColor=1C1C1E)
 ![Location](https://img.shields.io/badge/Pune,_India-8E8E93?style=flat-square&labelColor=1C1C1E)
+![Role](https://img.shields.io/badge/Data_Analyst-0A84FF?style=flat-square&labelColor=1C1C1E)
 
 </div>
 
----
+<br/>
 
-## 🔄 How I Work
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:1C1C1E,100:2C2C2E&text=How%20I%20Work&fontSize=26&fontColor=F5F5F7&fontAlign=8&fontAlignY=50&stroke=64D2FF&strokeWidth=2" width="100%" alt="How I Work" />
 
 ```mermaid
 %%{init: {'theme':'dark','themeVariables':{'fontFamily':'-apple-system, Segoe UI, Helvetica, Arial','lineColor':'#64D2FF','primaryTextColor':'#F5F5F7'}}}%%
@@ -44,21 +45,56 @@ flowchart LR
     class F d
 ```
 
-> Every analysis starts with a business question and ends with an action.
+<div align="center"><sub>Every analysis starts with a business question and ends with an action.</sub></div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:1C1C1E,100:2C2C2E&text=About%20Me&fontSize=26&fontColor=F5F5F7&fontAlign=8&fontAlignY=50&stroke=0A84FF&strokeWidth=2" width="100%" alt="About Me" />
 
-- 🎯 Data Analyst from **Pune, India** who answers **"so what?"** and **"now what?"**, not just builds charts
-- 📊 I love clean dashboards, sharp insights, and stories people remember
+```python
+class Sushrut:
+    role     = "Data Analyst"
+    base     = "Pune, India 🇮🇳"
+    mindset  = "Data is only valuable when it drives a decision."
+    strengths = ["Clean dashboards", "Sharp insights", "Data storytelling"]
+    learning = ["Advanced SQL", "Statistics"]
+    open_to  = ["Data Analyst roles", "Collaborations"]
+```
+
+- 🎯 I answer **"so what?"** and **"now what?"**, not just build charts
 - 🎨 Data + Design: I also publish visual work on [Behance](https://www.behance.net/sushrutgaikwad1)
-- 🌱 Currently learning: advanced SQL and statistics
 - 📫 Best way to reach me: [LinkedIn](https://www.linkedin.com/in/sushrut-g-a6227b228/)
 
----
+<br/>
 
-## 🛠️ Skills & Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:1C1C1E,100:2C2C2E&text=What%20I%20Deliver&fontSize=26&fontColor=F5F5F7&fontAlign=8&fontAlignY=50&stroke=BF5AF2&strokeWidth=2" width="100%" alt="What I Deliver" />
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 🧹 Clean
+Messy data turned into trusted, analysis-ready tables
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🔍 Analyze
+Patterns, trends and root causes that explain the "why"
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 📊 Communicate
+Dashboards and stories that make the next step obvious
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:1C1C1E,100:2C2C2E&text=Skills%20%26%20Tech%20Stack&fontSize=26&fontColor=F5F5F7&fontAlign=8&fontAlignY=50&stroke=FF9F0A&strokeWidth=2" width="100%" alt="Skills & Tech Stack" />
 
 <div align="center">
 
@@ -96,9 +132,9 @@ flowchart LR
 
 </div>
 
----
+<br/>
 
-## 📊 GitHub Stats
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:1C1C1E,100:2C2C2E&text=GitHub%20Stats&fontSize=26&fontColor=F5F5F7&fontAlign=8&fontAlignY=50&stroke=30D158&strokeWidth=2" width="100%" alt="GitHub Stats" />
 
 <div align="center">
 
@@ -107,11 +143,15 @@ flowchart LR
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sushrut001&theme=dark&background=0B0D14&ring=0A84FF&fire=FF9F0A&currStreakLabel=64D2FF&border=2A2D3A&borderRadius=24" alt="GitHub Streak" />
 
+<img src="https://github-profile-trophy.vercel.app/?username=Sushrut001&theme=nord&no-frame=true&no-bg=true&margin-w=10&column=7" alt="Trophies" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sushrut001&bg_color=0B0D14&color=64D2FF&line=0A84FF&point=F5F5F7&area=true&area_color=0A84FF&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Activity graph" />
+
 </div>
 
----
+<br/>
 
-## 🤝 Let's Connect
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:1C1C1E,100:2C2C2E&text=Let%27s%20Connect&fontSize=26&fontColor=F5F5F7&fontAlign=8&fontAlignY=50&stroke=FF375F&strokeWidth=2" width="100%" alt="Let's Connect" />
 
 <div align="center">
 
@@ -123,6 +163,8 @@ I'm open to **Data Analyst opportunities** and great conversations about data.
 
 <sub><i>"Without data, you're just another person with an opinion." — W. Edwards Deming</i></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:BF5AF2,50:5E5CE6,100:0A84FF&section=footer&reversal=true" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0A84FF,50:5E5CE6,100:BF5AF2" width="100%" alt="" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:BF5AF2,35:5E5CE6,70:0A84FF,100:64D2FF&section=footer&reversal=true" width="100%" alt="footer" />
 
 </div>
