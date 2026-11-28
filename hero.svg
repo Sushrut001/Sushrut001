@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Sushrut Gaikwad, Data Analyst">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B0D14"/><stop offset="1" stop-color="#14162A"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0.30"/></linearGradient>
+    <linearGradient id="spec" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.20"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#C7C7CC"/><stop offset="1" stop-color="#8E8E93"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
+    <clipPath id="clip"><rect width="1000" height="320" rx="32"/></clipPath>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#64D2FF"/><stop offset="1" stop-color="#0A84FF" stop-opacity="0.55"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0A84FF"/><stop offset="0.5" stop-color="#64D2FF"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-260 0" to="640 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="320" fill="url(#bg)"/>
+    
+  <g filter="url(#blur)" opacity="0.9">
+    <circle cx="180.0" cy="80.0" r="144.0" fill="#0A84FF" opacity="0.55">
+      <animate attributeName="cx" values="180.0;300.0;180.0" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="80.0;144.0;80.0" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800.0" cy="64.0" r="153.6" fill="#BF5AF2" opacity="0.50">
+      <animate attributeName="cx" values="800.0;660.0;800.0" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="64.0;128.0;64.0" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="550.0" cy="304.0" r="128.0" fill="#64D2FF" opacity="0.40">
+      <animate attributeName="cx" values="550.0;400.0;550.0" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="304.0;249.60000000000002;304.0" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950.0" cy="304.0" r="89.60000000000001" fill="#FF375F" opacity="0.28">
+      <animate attributeName="cy" values="304.0;224.0;304.0" dur="15s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+    <rect x="28" y="28" width="944" height="264" rx="28" fill="#fff" fill-opacity="0.055"/>
+    <rect x="28" y="28" width="944" height="110" rx="28" fill="url(#spec)" opacity="0.55"/>
+    <rect x="28.5" y="28.5" width="943" height="263" rx="27.5" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+      <rect x="70" y="62" width="142" height="30" rx="15" fill="#fff" fill-opacity="0.09" stroke="#fff" stroke-opacity="0.2"/>
+      <circle cx="90" cy="77" r="5" fill="#30D158"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+      <circle cx="90" cy="77" r="5" fill="none" stroke="#30D158"><animate attributeName="r" values="5;12" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/></circle>
+      <text x="104" y="82" font-size="13" font-weight="600" fill="#F5F5F7">Open to work</text>
+      <rect x="224" y="62" width="128" height="30" rx="15" fill="#fff" fill-opacity="0.09" stroke="#fff" stroke-opacity="0.2"/>
+      <circle cx="244" cy="77" r="4.5" fill="none" stroke="#F5F5F7" stroke-width="1.8"/><text x="256" y="82" font-size="13" font-weight="600" fill="#F5F5F7">Pune, India</text>
+
+      <text x="68" y="168" font-size="60" font-weight="700" letter-spacing="-1.5" fill="url(#silver)">Sushrut Gaikwad</text>
+      <mask id="nm"><text x="68" y="168" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#fff">Sushrut Gaikwad</text></mask>
+      <rect x="60" y="110" width="540" height="72" fill="url(#shine)" mask="url(#nm)"/>
+      <text x="70" y="205" font-size="24" font-weight="600" fill="#F5F5F7" letter-spacing="0.4">Data Analyst</text>
+      <text x="70" y="244" font-size="21" font-weight="500" fill="#64D2FF" opacity="1">Turning raw data into decisions<animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.02;0.23;0.25;1" values="0;1;1;0;0"/></text>
+    <text x="70" y="244" font-size="21" font-weight="500" fill="#64D2FF" opacity="0">SQL · Python · Power BI · Tableau · Excel<animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.25;0.27;0.48;0.5;1" values="0;0;1;1;0;0"/></text>
+    <text x="70" y="244" font-size="21" font-weight="500" fill="#64D2FF" opacity="0">Dashboards that drive real decisions<animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.5;0.52;0.73;0.75;1" values="0;0;1;1;0;0"/></text>
+    <text x="70" y="244" font-size="21" font-weight="500" fill="#64D2FF" opacity="0">Insight first. Charts second.<animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.75;0.77;0.98;1" values="0;0;1;1;0"/></text>
+    
+    </g>
+
+    <g>
+      <rect x="640" y="62" width="290" height="196" rx="22" fill="#000" fill-opacity="0.28" stroke="#fff" stroke-opacity="0.16"/>
+      <rect x="640" y="62" width="290" height="60" rx="22" fill="url(#spec)" opacity="0.5"/>
+      <circle cx="662" cy="82" r="5" fill="#FF5F57"/><circle cx="680" cy="82" r="5" fill="#FEBC2E"/><circle cx="698" cy="82" r="5" fill="#28C840"/>
+      <text x="912" y="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#8E8E93" text-anchor="end">insights.live</text>
+      <g opacity="0.95">
+      <rect x="676" y="188" width="20" height="38" rx="6" fill="url(#bar)">
+        <animate attributeName="height" values="38;92;38" dur="4.0s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="188;134;188" dur="4.0s" repeatCount="indefinite"/></rect>
+      <rect x="710" y="156" width="20" height="70" rx="6" fill="url(#bar)">
+        <animate attributeName="height" values="70;64;70" dur="4.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="156;162;156" dur="4.6s" repeatCount="indefinite"/></rect>
+      <rect x="744" y="174" width="20" height="52" rx="6" fill="url(#bar)">
+        <animate attributeName="height" values="52;104;52" dur="5.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="174;122;174" dur="5.2s" repeatCount="indefinite"/></rect>
+      <rect x="778" y="134" width="20" height="92" rx="6" fill="url(#bar)">
+        <animate attributeName="height" values="92;38;92" dur="5.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="134;188;134" dur="5.8s" repeatCount="indefinite"/></rect>
+      <rect x="812" y="162" width="20" height="64" rx="6" fill="url(#bar)">
+        <animate attributeName="height" values="64;70;64" dur="6.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="162;156;162" dur="6.4s" repeatCount="indefinite"/></rect>
+      <rect x="846" y="122" width="20" height="104" rx="6" fill="url(#bar)">
+        <animate attributeName="height" values="104;52;104" dur="7.0s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="122;174;122" dur="7.0s" repeatCount="indefinite"/></rect>
+      </g>
+      <path d="M 668 150 C 700 128, 722 176, 756 138 S 812 110, 840 128 S 888 96, 908 104" pathLength="1" fill="none" stroke="url(#line)" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1">
+        <animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.45;0.85;1" dur="6s" repeatCount="indefinite"/>
+      </path>
+      <circle r="5" fill="#fff"><animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.45;1" calcMode="linear" path="M 668 150 C 700 128, 722 176, 756 138 S 812 110, 840 128 S 888 96, 908 104"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.44;0.5;1" dur="6s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="384" viewBox="0 0 1000 384" role="img" aria-label="Skills and tech stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B0D14"/><stop offset="1" stop-color="#14162A"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0.30"/></linearGradient>
+    <linearGradient id="spec" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.20"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#C7C7CC"/><stop offset="1" stop-color="#8E8E93"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter><clipPath id="clip"><rect width="1000" height="384" rx="32"/></clipPath></defs>
+  <g clip-path="url(#clip)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="1000" height="384" fill="url(#bg)"/>
+    
+  <g filter="url(#blur)" opacity="0.9">
+    <circle cx="180.0" cy="96.0" r="155.52" fill="#0A84FF" opacity="0.55">
+      <animate attributeName="cx" values="180.0;300.0;180.0" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="96.0;172.8;96.0" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800.0" cy="76.80000000000001" r="165.888" fill="#BF5AF2" opacity="0.50">
+      <animate attributeName="cx" values="800.0;660.0;800.0" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="76.80000000000001;153.60000000000002;76.80000000000001" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="550.0" cy="364.79999999999995" r="138.24000000000004" fill="#64D2FF" opacity="0.40">
+      <animate attributeName="cx" values="550.0;400.0;550.0" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="364.79999999999995;299.52;364.79999999999995" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950.0" cy="364.79999999999995" r="96.76800000000001" fill="#FF375F" opacity="0.28">
+      <animate attributeName="cy" values="364.79999999999995;268.79999999999995;364.79999999999995" dur="15s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+    <rect x="1" y="1" width="998" height="382" rx="31" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+    <text x="44" y="58" font-size="12" font-weight="700" letter-spacing="1.8" fill="#8E8E93">BI &amp; VISUALIZATION</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.0s" begin="0.0s" repeatCount="indefinite"/>
+      <rect x="210" y="38" width="110" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="210" y="38" width="110" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="210" y="38" width="110" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="210.5" y="38.5" width="109" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="230" cy="57" r="5" fill="#FF9F0A"/>
+      <text x="244" y="63" font-size="14" font-weight="600" fill="#F5F5F7">Power BI</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.7s" begin="0.5s" repeatCount="indefinite"/>
+      <rect x="330" y="38" width="102" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="330" y="38" width="102" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="330" y="38" width="102" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="330.5" y="38.5" width="101" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="350" cy="57" r="5" fill="#FF9F0A"/>
+      <text x="364" y="63" font-size="14" font-weight="600" fill="#F5F5F7">Tableau</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="5.4s" begin="1.0s" repeatCount="indefinite"/>
+      <rect x="442" y="38" width="86" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="442" y="38" width="86" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="442" y="38" width="86" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="442.5" y="38.5" width="85" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="462" cy="57" r="5" fill="#FF9F0A"/>
+      <text x="476" y="63" font-size="14" font-weight="600" fill="#F5F5F7">Excel</text></g>
+    <text x="44" y="124" font-size="12" font-weight="700" letter-spacing="1.8" fill="#8E8E93">DATABASE</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="6.1s" begin="1.5s" repeatCount="indefinite"/>
+      <rect x="210" y="104" width="70" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="210" y="104" width="70" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="210" y="104" width="70" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="210.5" y="104.5" width="69" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="230" cy="123" r="5" fill="#0A84FF"/>
+      <text x="244" y="129" font-size="14" font-weight="600" fill="#F5F5F7">SQL</text></g>
+    <text x="44" y="190" font-size="12" font-weight="700" letter-spacing="1.8" fill="#8E8E93">PYTHON FOR DATA</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.0s" begin="2.0s" repeatCount="indefinite"/>
+      <rect x="210" y="170" width="94" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="210" y="170" width="94" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="210" y="170" width="94" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="210.5" y="170.5" width="93" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="230" cy="189" r="5" fill="#30D158"/>
+      <text x="244" y="195" font-size="14" font-weight="600" fill="#F5F5F7">Python</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.7s" begin="0.0s" repeatCount="indefinite"/>
+      <rect x="314" y="170" width="94" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="314" y="170" width="94" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="314" y="170" width="94" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="314.5" y="170.5" width="93" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="334" cy="189" r="5" fill="#30D158"/>
+      <text x="348" y="195" font-size="14" font-weight="600" fill="#F5F5F7">Pandas</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="5.4s" begin="0.5s" repeatCount="indefinite"/>
+      <rect x="418" y="170" width="86" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="418" y="170" width="86" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="418" y="170" width="86" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="418.5" y="170.5" width="85" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="438" cy="189" r="5" fill="#30D158"/>
+      <text x="452" y="195" font-size="14" font-weight="600" fill="#F5F5F7">NumPy</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="6.1s" begin="1.0s" repeatCount="indefinite"/>
+      <rect x="514" y="170" width="126" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="514" y="170" width="126" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="514" y="170" width="126" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="514.5" y="170.5" width="125" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="534" cy="189" r="5" fill="#30D158"/>
+      <text x="548" y="195" font-size="14" font-weight="600" fill="#F5F5F7">Matplotlib</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.0s" begin="1.5s" repeatCount="indefinite"/>
+      <rect x="650" y="170" width="102" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="650" y="170" width="102" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="650" y="170" width="102" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="650.5" y="170.5" width="101" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="670" cy="189" r="5" fill="#30D158"/>
+      <text x="684" y="195" font-size="14" font-weight="600" fill="#F5F5F7">Seaborn</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.7s" begin="2.0s" repeatCount="indefinite"/>
+      <rect x="762" y="170" width="102" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="762" y="170" width="102" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="762" y="170" width="102" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="762.5" y="170.5" width="101" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="782" cy="189" r="5" fill="#30D158"/>
+      <text x="796" y="195" font-size="14" font-weight="600" fill="#F5F5F7">Jupyter</text></g>
+    <text x="44" y="256" font-size="12" font-weight="700" letter-spacing="1.8" fill="#8E8E93">TOOLS</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="5.4s" begin="0.0s" repeatCount="indefinite"/>
+      <rect x="210" y="236" width="70" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="210" y="236" width="70" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="210" y="236" width="70" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="210.5" y="236.5" width="69" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="230" cy="255" r="5" fill="#5E5CE6"/>
+      <text x="244" y="261" font-size="14" font-weight="600" fill="#F5F5F7">Git</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="6.1s" begin="0.5s" repeatCount="indefinite"/>
+      <rect x="290" y="236" width="94" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="290" y="236" width="94" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="290" y="236" width="94" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="290.5" y="236.5" width="93" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="310" cy="255" r="5" fill="#5E5CE6"/>
+      <text x="324" y="261" font-size="14" font-weight="600" fill="#F5F5F7">GitHub</text></g>
+    <text x="44" y="322" font-size="12" font-weight="700" letter-spacing="1.8" fill="#8E8E93">CORE STRENGTHS</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.0s" begin="1.0s" repeatCount="indefinite"/>
+      <rect x="210" y="302" width="150" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="210" y="302" width="150" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="210" y="302" width="150" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="210.5" y="302.5" width="149" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="230" cy="321" r="5" fill="#FF375F"/>
+      <text x="244" y="327" font-size="14" font-weight="600" fill="#F5F5F7">Data Cleaning</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.7s" begin="1.5s" repeatCount="indefinite"/>
+      <rect x="370" y="302" width="70" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="370" y="302" width="70" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="370" y="302" width="70" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="370.5" y="302.5" width="69" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="390" cy="321" r="5" fill="#FF375F"/>
+      <text x="404" y="327" font-size="14" font-weight="600" fill="#F5F5F7">EDA</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="5.4s" begin="2.0s" repeatCount="indefinite"/>
+      <rect x="450" y="302" width="174" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="450" y="302" width="174" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="450" y="302" width="174" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="450.5" y="302.5" width="173" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="470" cy="321" r="5" fill="#FF375F"/>
+      <text x="484" y="327" font-size="14" font-weight="600" fill="#F5F5F7">Dashboard Design</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="6.1s" begin="0.0s" repeatCount="indefinite"/>
+      <rect x="634" y="302" width="182" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="634" y="302" width="182" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="634" y="302" width="182" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="634.5" y="302.5" width="181" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="654" cy="321" r="5" fill="#FF375F"/>
+      <text x="668" y="327" font-size="14" font-weight="600" fill="#F5F5F7">Data Storytelling</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.0s" begin="0.5s" repeatCount="indefinite"/>
+      <rect x="826" y="302" width="142" height="38" rx="19" fill="#0B0D14"/>
+      <rect x="826" y="302" width="142" height="38" rx="19" fill="#fff" fill-opacity="0.07"/>
+      <rect x="826" y="302" width="142" height="19" rx="19" fill="url(#spec)" opacity="0.5"/>
+      <rect x="826.5" y="302.5" width="141" height="37" rx="18.5" fill="none" stroke="url(#rim)"/>
+      <circle cx="846" cy="321" r="5" fill="#FF375F"/>
+      <text x="860" y="327" font-size="14" font-weight="600" fill="#F5F5F7">KPI Tracking</text></g>
+    
+  </g>
+</svg>
